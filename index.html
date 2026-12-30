@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Padaria J. Pães e Doces — Prévia dos 5 vídeos | Vanderlei Apps</title>
+<meta name="description" content="Prévia dos 5 vídeos de propaganda da Padaria J. Pães e Doces. Pacote fechado R$ 50.">
+<meta name="theme-color" content="#1d0f05">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:radial-gradient(900px 500px at 50% -10%,#8a4b16,#1d0f05 60%);color:#fff;user-select:none;-webkit-user-select:none}
+header{padding:28px 18px 14px;text-align:center;max-width:980px;margin:auto}
+.badge{display:inline-block;background:#ffd400;color:#2a1400;font-weight:900;padding:7px 14px;border-radius:999px;letter-spacing:.06em;font-size:13px}
+h1{font-size:clamp(28px,7vw,52px);line-height:1.05;margin:14px 0 8px;text-transform:uppercase}
+h1 span{color:#ffd400}
+.sub{color:#ffe9c9;font-size:17px;line-height:1.45;max-width:680px;margin:0 auto}
+.price{margin:20px auto 6px;background:linear-gradient(135deg,#a3540f,#6b3205);border:2px solid #ffd400;border-radius:20px;padding:16px;max-width:620px;box-shadow:0 14px 40px #0008}
+.price b{font-size:42px;color:#ffd400}
+.price p{margin:4px 0 0;font-size:16px}
+.note{color:#ffd9a8;font-size:14px;margin:12px auto 0;max-width:640px;line-height:1.4}
+main{max-width:980px;margin:auto;padding:16px 14px 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(5,1fr)}}
+.card{background:#2b1607;border:1px solid #ffffff22;border-radius:18px;overflow:hidden;box-shadow:0 10px 28px #0007}
+.thumb{position:relative;aspect-ratio:9/16;background:#000;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.thumb video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
+.wm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;overflow:hidden}
+.wm i{font-style:normal;font-weight:900;font-size:30px;letter-spacing:.12em;color:#ffffff55;transform:rotate(-28deg);white-space:nowrap;text-shadow:0 2px 8px #000}
+.play{position:absolute;inset:0;border:0;background:linear-gradient(transparent 55%,#000c);color:#fff;cursor:pointer;display:flex;align-items:flex-end;justify-content:center;padding:14px}
+.play span{background:#c46a12;border:2px solid #ffd400;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:24px;box-shadow:0 8px 24px #000a}
+.meta{padding:11px 12px 13px}
+.meta b{display:block;font-size:15px;line-height:1.25;min-height:38px}
+.meta small{color:#ffd400;font-weight:700}
+.cta{position:sticky;bottom:12px;margin:22px auto 0;max-width:620px;text-align:center}
+.cta a{display:block;background:#22c55e;color:#04150a;text-decoration:none;font-weight:900;font-size:19px;padding:17px 18px;border-radius:999px;box-shadow:0 14px 34px #000a;border:2px solid #bbf7d0}
+footer{text-align:center;color:#e8c9a8;padding:8px 18px 110px;font-size:14px;line-height:1.5}
+</style>
+</head>
+<body oncontextmenu="return false">
+<header>
+<div class="badge">PRÉVIA PARA ANALISAR • SEM COMPROMISSO</div>
+<h1>Padaria J. Pães e Doces<br><span>5 vídeos de propaganda</span></h1>
+<p class="sub">Toque em cada vídeo e analise com calma. Narração, legenda grande e efeitos, prontos para Status, Reels e Stories.</p>
+<div class="price"><b>R$ 50</b><p>pacote fechado com os 5 vídeos limpos<br><strong>sai por só R$ 10 cada vídeo</strong></p></div>
+<p class="note">Os vídeos limpos, em qualidade cheia, vão depois de fechar.</p>
+</header>
+<main><div class="grid" id="grid"></div>
+<div class="cta"><a href="https://wa.me/5514991079747?text=Ol%C3%A1%2C%20Vanderlei!%20Analisei%20a%20pr%C3%A9via%20dos%205%20v%C3%ADdeos%20da%20Padaria%20J.%20P%C3%A3es%20e%20Doces%20e%20quero%20fechar%20o%20pacote%20de%20R%24%2050.">✅ Quero fechar por R$ 50</a></div>
+</main>
+<footer>Vanderlei Apps • propaganda que chama cliente todo dia</footer>
+<script>
+const V=[
+["Pães Doces Trançados","Douradinho do forno"],
+["Flor de Goiabada","Para adoçar o dia"],
+["Pão Australiano","Toque artesanal"],
+["Pão de Batata e Parmesão","O queridinho da casa"],
+["Tradição desde 1995","Rua São Felipe, 161"]];
+const grid=document.getElementById('grid');
+let atual=null;
+V.forEach((v,i)=>{
+ const n=String(i+1).padStart(2,'0');
+ const card=document.createElement('section');card.className='card';
+ card.innerHTML=`<div class="thumb"><img src="posters/v${n}.jpg" alt="${v[0]}" draggable="false"><div class="wm"><i>AMOSTRA</i></div><button class="play" aria-label="Assistir ${v[0]}"><span>▶</span></button></div><div class="meta"><b>${i+1}. ${v[0]}</b><small>${v[1]}</small></div>`;
+ const thumb=card.querySelector('.thumb'),btn=card.querySelector('.play');
+ btn.onclick=()=>{
+   if(atual&&atual!==thumb.querySelector('video')){atual.pause();}
+   let video=thumb.querySelector('video');
+   if(!video){
+     video=document.createElement('video');
+     video.src='videos/v'+n+'.mp4';video.playsInline=true;video.controls=true;
+     video.controlsList='nodownload noplaybackrate';video.disablePictureInPicture=true;
+     video.setAttribute('disableRemotePlayback','');video.preload='auto';
+     video.oncontextmenu=()=>false;
+     thumb.querySelector('img').replaceWith(video);
+     atual=video;video.play();btn.style.display='none';
+     video.onpause=()=>{btn.style.display='flex';btn.querySelector('span').textContent='▶';};
+     video.onplay=()=>{btn.style.display='none';};
+     video.onclick=()=>{video.paused?video.play():video.pause();};
+   }else{atual=video;video.play();}
+ };
+ grid.appendChild(card);
+});
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('dragstart',e=>e.preventDefault());
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['s','u','p'].includes(e.key.toLowerCase()))e.preventDefault();});
+</script>
+</body>
+</html>
